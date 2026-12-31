@@ -3,7 +3,7 @@ name: Lunes KeepAlive 账号1
 on:
   schedule:
     # 每10天：1/11/21号 04:00 UTC = 北京12:00
-    - cron: '0 4 1,11,21 * *'
+    - cron: '12 4 * * *'
   workflow_dispatch:
 
 jobs:
